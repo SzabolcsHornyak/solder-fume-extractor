@@ -6,7 +6,7 @@
 
 | STL | 3MF body | Size (mm) | Material | What it is |
 |---|---|---|---|---|
-| `base-box.stl` | Body12 | 150 x 184 x 38.5 | any | Base box: UPS module + cells, switch cut-out, lid screw holes |
+| `base-box.stl` | Body12 | 150 x 184 x 38.5 | any | Base box (lower housing): UPS module + cells, switch cut-out, lid screw holes, and a tool holder on both the left and right side for soldering consumables |
 | `base-lid.stl` | Body14 | 150 x 184 x 35 | any | Base lid / top plate with the two encoder holes and hinge bracket |
 | `fan-housing.stl` | Body5 | 150 x 189.5 x 35 | any | Fan housing with hinge ears (cable passes through the hinge) |
 | `grille-front-plate.stl` | Body9 | 158 x 145 x 20 | any | Hex-grille front cover plate |

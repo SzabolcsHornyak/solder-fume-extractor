@@ -8,6 +8,7 @@ A cheap, battery-powered, foldable soldering fume extractor with a PWM-controlle
 
 - 12 V 4-pin PWM fan (be quiet! Pure Wings 3 140 mm), 25 kHz PWM, tach (RPM) readout over serial
 - 8 × WS2812B LED strip as work light, 8 colours, adjustable brightness
+- Tool holders on the left and right side of the base for soldering consumables
 - Replaceable 3 mm activated-carbon filter sheet between the grille and the fan guard plate
 - Two rotary encoders with push buttons:
   - **Encoder 1** – turn: fan speed (LEDs briefly show a status bar), push: fan on/off
