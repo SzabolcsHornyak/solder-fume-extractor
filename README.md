@@ -8,6 +8,7 @@ A cheap, battery-powered, foldable soldering fume extractor with a PWM-controlle
 
 - 12 V 4-pin PWM fan (be quiet! Pure Wings 3 140 mm), 25 kHz PWM, tach (RPM) readout over serial
 - 8 × WS2812B LED strip as work light, 8 colours, adjustable brightness
+- Replaceable 3 mm activated-carbon filter sheet between the grille and the fan guard plate
 - Two rotary encoders with push buttons:
   - **Encoder 1** – turn: fan speed (LEDs briefly show a status bar), push: fan on/off
   - **Encoder 2** – turn: LED brightness (never goes fully off), short push: next colour, hold 2 s: LED strip on/off
@@ -47,7 +48,7 @@ All tunables (LED limits, fan kick-start, button timing, …) are constants at t
 
 ## Safety
 
-Low-voltage (12 V) design, but it uses lithium cells: use a UPS module with protection, never short the cells, and check polarity before connecting. This is a hobby project provided as-is, without warranty. A fan-based extractor with no filter only moves fumes away; use an activated-carbon filter or vent outdoors if you solder lead-free for long periods.
+Low-voltage (12 V) design, but it uses lithium cells: use a UPS module with protection, never short the cells, and check polarity before connecting. This is a hobby project provided as-is, without warranty. A fan-based extractor with no filter only moves fumes away; fit the carbon filter sheet (see the BOM) or vent outdoors if you solder lead-free for long periods.
 
 ## License
 

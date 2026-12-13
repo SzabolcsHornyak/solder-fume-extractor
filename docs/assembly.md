@@ -39,11 +39,11 @@ Hold BOOT while plugging in USB if the board is not detected.
 
 ![Internals](images/85-internals-top.jpg)
 
-1. Melt M3 inserts into the base box and base lid. Glue the 10 x 2 mm magnets into the fan housing and the grille front plate (mind the polarity).
+1. Melt the M3 heat-set inserts (4 pcs.) into the base box and base lid. Glue the 10 x 2 mm magnets into the fan housing and the grille front plate (mind the polarity).
 2. Mount the UPS module and the two 18650 cells, the PCB and the buck module.
 3. Fit the rocker switch in the +12 V line only.
 4. Route the fan and LED cables through the hinge.
-5. Stick the LED strip on top of the fan housing and fit the cover bar (it stays in place; glue it if you like). Snap the fan guard plate in (it clicks into place, see the photo below), then attach the grille front plate with its magnets.
+5. Stick the LED strip on top of the fan housing and fit the cover bar (it stays in place; glue it if you like). Cut the 3 mm activated-carbon filter sheet to size and lay it between the fan guard plate and the grille front plate. Snap the fan guard plate in (it clicks into place, see the photo below), then attach the grille front plate with its magnets.
 6. Join the hinge with the PETG bolt, rod and nut, close the lid with the M3 screws (6-12 mm, DIN 7991) and fit the knobs.
 
 ![Fan guard plate snapped into place, LED strip below the cover bar](images/87-fan-interior.jpg)

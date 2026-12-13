@@ -29,7 +29,8 @@ If a Schottky pair does not give a clean 3.3 V data level at your strip, replace
 | 1 | 12 V 2 × 18650 UPS module (LX-2BUPS) + 2 × 18650 cells |
 | 1 | Rocker switch (cut-out 20.5 mm) |
 | 2 | Knobs for EC11 (6 mm shaft) |
-| n | M3 brass heat-set inserts, Ø4.5 × 5.9 mm |
+| 4 | M3 brass heat-set inserts, Ø4.5 × 5.9 mm |
+| 1 | Cuttable activated-carbon filter sheet, 3 mm thick (sits between the grille front plate and the fan guard plate) |
 | n | M3 countersunk screws (DIN 7991), mixed lengths 6-12 mm |
 | n | Neodymium magnets 10 x 2 mm (hold the grille front plate) |
 | 1 set | PETG-printed hinge bolt, rod (46 mm) and nut, see `cad/` |

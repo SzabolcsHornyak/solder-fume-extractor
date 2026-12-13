@@ -27,6 +27,6 @@ The hinge/fastening parts are recommended in **PETG**. STEP sources are in `step
 ## Assembly notes for the parts
 
 - **Grille front plate (Body9)** is held on the fan housing (Body5) by **magnets (10 mm diameter x 2 mm)**. Gluing the magnets in is recommended.
-- **Fan guard plate (Body10)** snaps into place, no glue needed.
+- **Fan guard plate (Body10)** snaps into place, no glue needed. Put a **3 mm cuttable activated-carbon filter sheet** between the grille front plate (Body9) and the guard plate (Body10).
 - **LED cover bar (Body11)** stays in place by itself; glue it if you want it permanent.
-- Panels use M3 brass heat-set inserts (4.5 mm dia x 5.9 mm long). Screws: M3, **6-12 mm in several lengths**, countersunk (DIN 7991).
+- 4 x M3 brass heat-set inserts (4.5 mm dia x 5.9 mm long) are needed. Screws: M3, **6-12 mm in several lengths**, countersunk (DIN 7991).
