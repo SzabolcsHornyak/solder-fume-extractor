@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "solder-fume-extractor")(type "KiCad")(uri "${KIPRJMOD}/solder-fume-extractor.pretty")(options "")(descr "Footprints converted from the EasyEDA Pro project"))
+)
