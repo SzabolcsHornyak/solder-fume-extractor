@@ -26,14 +26,15 @@ A cheap, battery-powered, foldable soldering fume extractor with a PWM-controlle
 | Path | Content |
 |---|---|
 | `firmware/` | PlatformIO project (Arduino-Pico / RP2040-Zero) |
-| `hardware/pcb/` | EasyEDA Pro project export (schematic + routed PCB) |
-| `hardware/` | [Bill of materials](hardware/BOM.md), [wiring & pin tables](hardware/wiring.md) |
+| `hardware/pcb/` | Routed PCB: EasyEDA Pro original (no schematic), KiCad conversion, Gerber/drill, STEP – see the [PCB notes](hardware/pcb/README.md) |
+| `hardware/` | [Bill of materials](hardware/BOM.md), [wiring & pin tables](hardware/wiring.md), [netlist](hardware/netlist.md) (the circuit reference, as there is no schematic) |
+| `tools/pcb-convert/` | Scripts that regenerate the KiCad, Gerber and other open files from the EasyEDA project |
 | `cad/` | `FanController.3mf`, one STL per part, knob and PETG hinge parts (STEP + STL) |
 | `docs/` | [Assembly guide](docs/assembly.md) and photos |
 
 ## Quick start
 
-1. Order the PCB (Gerbers exported from the EasyEDA project) and the parts in the [BOM](hardware/BOM.md).
+1. Order the PCB (see [ordering the board](hardware/pcb/README.md#ordering-the-board)) and the parts in the [BOM](hardware/BOM.md).
 2. Print the parts from `cad/` (see [print notes](cad/README.md)).
 3. Solder and test the PCB, flash the firmware, assemble the housing – follow the [assembly guide](docs/assembly.md).
 

@@ -4,7 +4,7 @@ Tools: soldering iron (fine tip), flux, tweezers, multimeter, 3D printer, solder
 
 ## 1. Order and print
 
-1. Export Gerbers from `hardware/pcb/solder-fume-extractor.epro2` (EasyEDA Pro → Fabrication) and order the bare PCB. Parts: see the [BOM](../hardware/BOM.md).
+1. Order the bare PCB: export Gerbers from `hardware/pcb/solder-fume-extractor.epro2` (EasyEDA Pro → Fabrication), or use `hardware/pcb/gerber.zip` (see the [PCB notes](../hardware/pcb/README.md#ordering-the-board)). Parts: see the [BOM](../hardware/BOM.md).
 2. Print the parts in [`cad/`](../cad/README.md).
 
 ## 2. Solder the PCB
